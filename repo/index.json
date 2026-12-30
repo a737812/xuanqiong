@@ -6,7 +6,7 @@
         "0.1.0": {
           "arch": "x86_64",
           "file": "xq-base-0.1.0-x86_64.xqp",
-          "sha256": "16e03ad1b42cb64c79713487531fa985943d1dfd269fb35029fd11ee0c09bece",
+          "sha256": "ddaba151dae5233308b56f9c4a8d992b4949c22d0bc058db085092c851372076",
           "size": 960
         }
       }
@@ -16,7 +16,7 @@
         "0.4.16": {
           "arch": "x86_64",
           "file": "xq-kernel-0.4.16-x86_64.xqp",
-          "sha256": "88aa1d9b6545b176d7551ee346ccb805fae81d60f9f504493a4ceea075c55597",
+          "sha256": "c1f3b4eee626dac1e5bccef17caccad41bbe2edad1110a9dbddef9f828e6d5b6",
           "size": 406
         }
       }
