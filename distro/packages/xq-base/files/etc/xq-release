@@ -1,0 +1,5 @@
+NAME="XuanQiong"
+ID=xuanqiong
+VERSION=0.1.0
+ARCH=x86_64
+KERNEL=NT (ReactOS 0.4.16 + xq patches)

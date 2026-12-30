@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "packages": {
+    "xq-base": {
+      "versions": {
+        "0.1.0": {
+          "arch": "x86_64",
+          "file": "xq-base-0.1.0-x86_64.xqp",
+          "sha256": "16e03ad1b42cb64c79713487531fa985943d1dfd269fb35029fd11ee0c09bece",
+          "size": 960
+        }
+      }
+    },
+    "xq-kernel": {
+      "versions": {
+        "0.4.16": {
+          "arch": "x86_64",
+          "file": "xq-kernel-0.4.16-x86_64.xqp",
+          "sha256": "88aa1d9b6545b176d7551ee346ccb805fae81d60f9f504493a4ceea075c55597",
+          "size": 406
+        }
+      }
+    }
+  }
+}

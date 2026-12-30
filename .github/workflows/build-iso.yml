@@ -1,0 +1,40 @@
+name: Build ISO
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x86_64, i386]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: "构建全部包"
+        run: bash tools/build_packages.sh dist
+      - name: "安装构建依赖"
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build xorriso qemu-system-x86
+      - name: "构建 ISO (${{ matrix.arch }})"
+        env:
+          ARCH: ${{ matrix.arch }}
+        run: bash tools/build_iso.sh
+      - name: "QEMU 冒烟测试"
+        if: matrix.arch == 'x86_64'
+        run: bash tools/qemu_smoke.sh xuanqiong-*.iso 90
+      - name: "上传 ISO"
+        uses: actions/upload-artifact@v4
+        with:
+          name: xuanqiong-${{ matrix.arch }}-iso
+          path: xuanqiong-*.iso

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "name": "xq-base",
+  "version": "0.1.0",
+  "arch": "x86_64",
+  "summary": "玄穹基础包",
+  "description": "玄穹发行版的基础用户态：/etc/xq-release 与 xq-sh 占位入口。",
+  "license": "Apache-2.0",
+  "depends": [
+    { "name": "xq-kernel", "version": ">=0.4.16" }
+  ],
+  "files": []
+}

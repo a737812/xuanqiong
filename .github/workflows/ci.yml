@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: "单元测试"
+        run: python3 -m unittest discover -s tests -v
+      - name: "构建全部包并校验"
+        run: bash tools/build_packages.sh dist
+      - name: "上传包产物"
+        uses: actions/upload-artifact@v4
+        with:
+          name: xqp-packages
+          path: dist/

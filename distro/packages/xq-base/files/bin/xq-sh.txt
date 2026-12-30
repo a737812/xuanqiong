@@ -1,0 +1,3 @@
+# 玄穹 shell（xq-sh）占位入口
+# P0 阶段为占位文件；P2 阶段替换为自研 Win32 shell。
+xuanqiong-sh: placeholder

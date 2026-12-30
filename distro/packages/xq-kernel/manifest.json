@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "xq-kernel",
+  "version": "0.4.16",
+  "arch": "x86_64",
+  "summary": "玄穹 NT 内核（ReactOS 上游 + 玄穹补丁层）",
+  "description": "ntoskrnl + HAL + win32k。由 CI 从 reactos/reactos 上游 commit 构建，叠加 distro/kernel/patches 补丁层。",
+  "license": "GPL-2.0-or-later",
+  "depends": [],
+  "files": []
+}
